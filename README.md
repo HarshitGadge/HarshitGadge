@@ -211,16 +211,16 @@ Short write-ups on decisions in these projects, each backed by a run in its repo
 ## Latest work
 
 <!--STATS:START-->
-In the last 30 days I merged **64** pull requests across **7** repositories and published **9** releases. <sub>Counted from the GitHub API on Nov 27, 2026.</sub>
+In the last 30 days I merged **68** pull requests across **7** repositories and published **9** releases. <sub>Counted from the GitHub API on Nov 28, 2026.</sub>
 <!--STATS:END-->
 
 <!--ACTIVITY:START-->
+- `Nov 28` merged [Add Grounded Policy Assistant as record 8](https://github.com/HarshitGadge/HarshitGadge.github.io/pull/16) in **HarshitGadge.github.io**
+- `Nov 28` merged [Add a Streamlit landing page](https://github.com/HarshitGadge/grounded-policy-assistant/pull/9) in **grounded-policy-assistant**
+- `Nov 28` merged [Add faithfulness results on RAGTruth's human labels](https://github.com/HarshitGadge/ragbench/pull/18) in **ragbench**
+- `Nov 27` merged [Make the NLI faithfulness run observable, faster and sharded](https://github.com/HarshitGadge/ragbench/pull/17) in **ragbench**
 - `Nov 27` merged [Score the agent with a free OpenRouter model](https://github.com/HarshitGadge/grounded-policy-assistant/pull/8) in **grounded-policy-assistant**
 - `Nov 27` merged [Score recall@5 with RAGBench](https://github.com/HarshitGadge/grounded-policy-assistant/pull/7) in **grounded-policy-assistant**
-- `Nov 27` merged [Show whether the OpenRouter model used structured outputs](https://github.com/HarshitGadge/grounded-policy-assistant/pull/6) in **grounded-policy-assistant**
-- `Nov 27` merged [Add --recall-k to report recall at any cutoffs](https://github.com/HarshitGadge/ragbench/pull/16) in **ragbench**
-- `Nov 27` merged [Evaluate retrieval and the agent with RAGBench](https://github.com/HarshitGadge/grounded-policy-assistant/pull/5) in **grounded-policy-assistant**
-- `Nov 27` merged [Add an OpenRouter answerer](https://github.com/HarshitGadge/grounded-policy-assistant/pull/4) in **grounded-policy-assistant**
 <!--ACTIVITY:END-->
 
 <sub>A GitHub Action refreshes this list every morning from my public activity.</sub>
@@ -242,9 +242,9 @@ Evaluations first, then the newest CI run of each project. A GitHub Action rebui
 | Project | Run | Result | When |
 |---|---|---|---|
 | **agentic-rag-service** | BEIR SciFact retrieval eval | nDCG@10 **0.713**, p95 27.9 ms over 300 queries | [`Sep 28, 2026`](https://github.com/HarshitGadge/agentic-rag-service/blob/d9ce04a2c843cb3648f6f19f6e84bc800de06d28/eval/results/scifact.json) |
-| **grounded-policy-assistant** | CI: CI on `main` | passed | [`Nov 27, 2026`](https://github.com/HarshitGadge/grounded-policy-assistant/actions/runs/46053927575) |
-| **ragbench** | CI: CI on `main` | passed | [`Nov 27, 2026`](https://github.com/HarshitGadge/ragbench/actions/runs/46042176784) |
-| **HarshitGadge.github.io** | CI: pages build and deployment on `main` | passed | [`Nov 27, 2026`](https://github.com/HarshitGadge/HarshitGadge.github.io/actions/runs/46034877861) |
+| **grounded-policy-assistant** | CI: CI on `main` | passed | [`Nov 28, 2026`](https://github.com/HarshitGadge/grounded-policy-assistant/actions/runs/46098858617) |
+| **HarshitGadge.github.io** | CI: pages build and deployment on `main` | passed | [`Nov 28, 2026`](https://github.com/HarshitGadge/HarshitGadge.github.io/actions/runs/46098884760) |
+| **ragbench** | CI: CI on `main` | passed | [`Nov 28, 2026`](https://github.com/HarshitGadge/ragbench/actions/runs/46093743996) |
 | **agentic-rag-service** | CI: tests on `main` | passed | [`Nov 27, 2026`](https://github.com/HarshitGadge/agentic-rag-service/actions/runs/45939961246) |
 | **medicare-claims-analytics** | CI: ci on `main` | passed | [`Nov 27, 2026`](https://github.com/HarshitGadge/medicare-claims-analytics/actions/runs/45925887322) |
 | **capability-runtime** | CI: tests on `main` | passed | [`Sep 27, 2026`](https://github.com/HarshitGadge/capability-runtime/actions/runs/36347628246) |
