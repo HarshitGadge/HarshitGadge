@@ -211,16 +211,15 @@ Short write-ups on decisions in these projects, each backed by a run in its repo
 ## Latest work
 
 <!--STATS:START-->
-In the last 30 days I merged **68** pull requests across **7** repositories and published **9** releases. <sub>Counted from the GitHub API on Nov 28, 2026.</sub>
+In the last 30 days I merged **73** pull requests across **8** repositories and published **9** releases. <sub>Counted from the GitHub API on Nov 29, 2026.</sub>
 <!--STATS:END-->
 
 <!--ACTIVITY:START-->
-- `Nov 28` merged [Add Grounded Policy Assistant as record 8](https://github.com/HarshitGadge/HarshitGadge.github.io/pull/16) in **HarshitGadge.github.io**
-- `Nov 28` merged [Add a Streamlit landing page](https://github.com/HarshitGadge/grounded-policy-assistant/pull/9) in **grounded-policy-assistant**
-- `Nov 28` merged [Add faithfulness results on RAGTruth's human labels](https://github.com/HarshitGadge/ragbench/pull/18) in **ragbench**
-- `Nov 27` merged [Make the NLI faithfulness run observable, faster and sharded](https://github.com/HarshitGadge/ragbench/pull/17) in **ragbench**
-- `Nov 27` merged [Score the agent with a free OpenRouter model](https://github.com/HarshitGadge/grounded-policy-assistant/pull/8) in **grounded-policy-assistant**
-- `Nov 27` merged [Score recall@5 with RAGBench](https://github.com/HarshitGadge/grounded-policy-assistant/pull/7) in **grounded-policy-assistant**
+- `Nov 29` merged [Compare sentence embeddings and a fine-tuned transformer with TF-IDF](https://github.com/HarshitGadge/fraud-screening/pull/6) in **fraud-screening**
+- `Nov 29` merged [Group postings that share a description into one poster, and rerun every result](https://github.com/HarshitGadge/fraud-screening/pull/5) in **fraud-screening**
+- `Nov 29` merged [Explain each flagged posting with SHAP reason codes](https://github.com/HarshitGadge/fraud-screening/pull/4) in **fraud-screening**
+- `Nov 29` merged [Calibrate scores and pick the review cutoff from review and miss costs](https://github.com/HarshitGadge/fraud-screening/pull/3) in **fraud-screening**
+- `Nov 28` merged [Package the pipeline, add a one-command run, tests and CI](https://github.com/HarshitGadge/fraud-screening/pull/2) in **fraud-screening**
 <!--ACTIVITY:END-->
 
 <sub>A GitHub Action refreshes this list every morning from my public activity.</sub>
@@ -242,6 +241,7 @@ Evaluations first, then the newest CI run of each project. A GitHub Action rebui
 | Project | Run | Result | When |
 |---|---|---|---|
 | **agentic-rag-service** | BEIR SciFact retrieval eval | nDCG@10 **0.713**, p95 27.9 ms over 300 queries | [`Sep 28, 2026`](https://github.com/HarshitGadge/agentic-rag-service/blob/d9ce04a2c843cb3648f6f19f6e84bc800de06d28/eval/results/scifact.json) |
+| **fraud-screening** | CI: CI on `main` | passed | [`Nov 29, 2026`](https://github.com/HarshitGadge/fraud-screening/actions/runs/46281186768) |
 | **grounded-policy-assistant** | CI: CI on `main` | passed | [`Nov 28, 2026`](https://github.com/HarshitGadge/grounded-policy-assistant/actions/runs/46098858617) |
 | **HarshitGadge.github.io** | CI: pages build and deployment on `main` | passed | [`Nov 28, 2026`](https://github.com/HarshitGadge/HarshitGadge.github.io/actions/runs/46098884760) |
 | **ragbench** | CI: CI on `main` | passed | [`Nov 28, 2026`](https://github.com/HarshitGadge/ragbench/actions/runs/46093743996) |
