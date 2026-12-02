@@ -211,10 +211,13 @@ Short write-ups on decisions in these projects, each backed by a run in its repo
 ## Latest work
 
 <!--STATS:START-->
-In the last 30 days I merged **75** pull requests across **8** repositories and published **9** releases. <sub>Counted from the GitHub API on Dec 01, 2026.</sub>
+In the last 30 days I merged **78** pull requests across **8** repositories and published **9** releases. <sub>Counted from the GitHub API on Dec 02, 2026.</sub>
 <!--STATS:END-->
 
 <!--ACTIVITY:START-->
+- `Dec 01` merged [Link the live Streamlit demo at the top of the README](https://github.com/HarshitGadge/fraud-screening/pull/10) in **fraud-screening**
+- `Dec 01` merged [Link record 8 to the live Grounded Policy Assistant page](https://github.com/HarshitGadge/HarshitGadge.github.io/pull/17) in **HarshitGadge.github.io**
+- `Dec 01` merged [Move the Streamlit demo to the top of the repo](https://github.com/HarshitGadge/fraud-screening/pull/9) in **fraud-screening**
 - `Nov 30` merged [Make the demo deployable on Streamlit Community Cloud](https://github.com/HarshitGadge/fraud-screening/pull/8) in **fraud-screening**
 - `Nov 30` merged [Serve the model: FastAPI scorer and Streamlit demo](https://github.com/HarshitGadge/fraud-screening/pull/7) in **fraud-screening**
 - `Nov 29` merged [Compare sentence embeddings and a fine-tuned transformer with TF-IDF](https://github.com/HarshitGadge/fraud-screening/pull/6) in **fraud-screening**
@@ -239,9 +242,9 @@ Evaluations first, then the newest CI run of each project. A GitHub Action rebui
 | Project | Run | Result | When |
 |---|---|---|---|
 | **agentic-rag-service** | BEIR SciFact retrieval eval | nDCG@10 **0.713**, p95 27.9 ms over 300 queries | [`Sep 28, 2026`](https://github.com/HarshitGadge/agentic-rag-service/blob/d9ce04a2c843cb3648f6f19f6e84bc800de06d28/eval/results/scifact.json) |
-| **fraud-screening** | CI: CI on `main` | passed | [`Nov 30, 2026`](https://github.com/HarshitGadge/fraud-screening/actions/runs/46465410135) |
+| **fraud-screening** | CI: CI on `main` | passed | [`Dec 01, 2026`](https://github.com/HarshitGadge/fraud-screening/actions/runs/46738332213) |
+| **HarshitGadge.github.io** | CI: pages build and deployment on `main` | passed | [`Dec 01, 2026`](https://github.com/HarshitGadge/HarshitGadge.github.io/actions/runs/46588705739) |
 | **grounded-policy-assistant** | CI: CI on `main` | passed | [`Nov 28, 2026`](https://github.com/HarshitGadge/grounded-policy-assistant/actions/runs/46098858617) |
-| **HarshitGadge.github.io** | CI: pages build and deployment on `main` | passed | [`Nov 28, 2026`](https://github.com/HarshitGadge/HarshitGadge.github.io/actions/runs/46098884760) |
 | **ragbench** | CI: CI on `main` | passed | [`Nov 28, 2026`](https://github.com/HarshitGadge/ragbench/actions/runs/46093743996) |
 | **agentic-rag-service** | CI: tests on `main` | passed | [`Nov 27, 2026`](https://github.com/HarshitGadge/agentic-rag-service/actions/runs/45939961246) |
 | **medicare-claims-analytics** | CI: ci on `main` | passed | [`Nov 27, 2026`](https://github.com/HarshitGadge/medicare-claims-analytics/actions/runs/45925887322) |
