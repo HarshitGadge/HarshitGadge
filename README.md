@@ -211,16 +211,16 @@ Short write-ups on decisions in these projects, each backed by a run in its repo
 ## Latest work
 
 <!--STATS:START-->
-In the last 30 days I merged **78** pull requests across **8** repositories and published **9** releases. <sub>Counted from the GitHub API on Dec 05, 2026.</sub>
+In the last 30 days I merged **79** pull requests across **9** repositories and published **9** releases. <sub>Counted from the GitHub API on Dec 06, 2026.</sub>
 <!--STATS:END-->
 
 <!--ACTIVITY:START-->
+- `Dec 06` merged [Review and automate GH project](https://github.com/gpsaggese/gpsaggese.github.io/pull/975) in **gpsaggese/gpsaggese.github.io**
 - `Dec 01` merged [Link the live Streamlit demo at the top of the README](https://github.com/HarshitGadge/fraud-screening/pull/10) in **fraud-screening**
 - `Dec 01` merged [Link record 8 to the live Grounded Policy Assistant page](https://github.com/HarshitGadge/HarshitGadge.github.io/pull/17) in **HarshitGadge.github.io**
 - `Dec 01` merged [Move the Streamlit demo to the top of the repo](https://github.com/HarshitGadge/fraud-screening/pull/9) in **fraud-screening**
 - `Nov 30` merged [Make the demo deployable on Streamlit Community Cloud](https://github.com/HarshitGadge/fraud-screening/pull/8) in **fraud-screening**
 - `Nov 30` merged [Serve the model: FastAPI scorer and Streamlit demo](https://github.com/HarshitGadge/fraud-screening/pull/7) in **fraud-screening**
-- `Nov 29` merged [Compare sentence embeddings and a fine-tuned transformer with TF-IDF](https://github.com/HarshitGadge/fraud-screening/pull/6) in **fraud-screening**
 <!--ACTIVITY:END-->
 
 <sub>A GitHub Action refreshes this list every morning from my public activity.</sub>
