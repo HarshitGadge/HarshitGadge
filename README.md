@@ -211,16 +211,16 @@ Short write-ups on decisions in these projects, each backed by a run in its repo
 ## Latest work
 
 <!--STATS:START-->
-In the last 30 days I merged **81** pull requests across **9** repositories and published **9** releases. <sub>Counted from the GitHub API on Dec 10, 2026.</sub>
+In the last 30 days I merged **81** pull requests across **9** repositories and published **9** releases. <sub>Counted from the GitHub API on Dec 11, 2026.</sub>
 <!--STATS:END-->
 
 <!--ACTIVITY:START-->
+- `Dec 10` opened [Blog: cc_lint.py](https://github.com/gpsaggese/gpsaggese.github.io/pull/1091) in **gpsaggese/gpsaggese.github.io**
 - `Dec 08` merged [Prevent the emdash from being removed in the example about how to not use it](https://github.com/gpsaggese/helpers/pull/1534) in **gpsaggese/helpers**
 - `Dec 08` merged [Blog: Write a blog on cc_lint.py](https://github.com/gpsaggese/gpsaggese.github.io/pull/1066) in **gpsaggese/gpsaggese.github.io**
 - `Dec 06` merged [Review and automate GH project](https://github.com/gpsaggese/gpsaggese.github.io/pull/975) in **gpsaggese/gpsaggese.github.io**
 - `Dec 01` merged [Link the live Streamlit demo at the top of the README](https://github.com/HarshitGadge/fraud-screening/pull/10) in **fraud-screening**
 - `Dec 01` merged [Link record 8 to the live Grounded Policy Assistant page](https://github.com/HarshitGadge/HarshitGadge.github.io/pull/17) in **HarshitGadge.github.io**
-- `Dec 01` merged [Move the Streamlit demo to the top of the repo](https://github.com/HarshitGadge/fraud-screening/pull/9) in **fraud-screening**
 <!--ACTIVITY:END-->
 
 <sub>A GitHub Action refreshes this list every morning from my public activity.</sub>
