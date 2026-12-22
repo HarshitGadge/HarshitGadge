@@ -211,16 +211,16 @@ Short write-ups on decisions in these projects, each backed by a run in its repo
 ## Latest work
 
 <!--STATS:START-->
-In the last 30 days I merged **84** pull requests across **9** repositories and published **9** releases. <sub>Counted from the GitHub API on Dec 21, 2026.</sub>
+In the last 30 days I merged **84** pull requests across **9** repositories and published **9** releases. <sub>Counted from the GitHub API on Dec 22, 2026.</sub>
 <!--STATS:END-->
 
 <!--ACTIVITY:START-->
+- `Dec 21` opened [Blog: lint_text.py in 30 mins (final sections and checklist)](https://github.com/gpsaggese/gpsaggese.github.io/pull/1201) in **gpsaggese/gpsaggese.github.io**
 - `Dec 18` merged [Blog: lint_text.py in 30 mins (Setup and scenarios)](https://github.com/gpsaggese/gpsaggese.github.io/pull/1157) in **gpsaggese/gpsaggese.github.io**
 - `Dec 17` merged [Blog: lint_text.py in 30 mins (WIP, do not merge)](https://github.com/gpsaggese/gpsaggese.github.io/pull/1132) in **gpsaggese/gpsaggese.github.io**
 - `Dec 15` merged [Blog: lint_text.py in 30 mins](https://github.com/gpsaggese/gpsaggese.github.io/pull/1125) in **gpsaggese/gpsaggese.github.io**
 - `Dec 08` merged [Prevent the emdash from being removed in the example about how to not use it](https://github.com/gpsaggese/helpers/pull/1534) in **gpsaggese/helpers**
 - `Dec 08` merged [Blog: Write a blog on cc_lint.py](https://github.com/gpsaggese/gpsaggese.github.io/pull/1066) in **gpsaggese/gpsaggese.github.io**
-- `Dec 06` merged [Process: Review and automate GH project](https://github.com/gpsaggese/gpsaggese.github.io/pull/975) in **gpsaggese/gpsaggese.github.io**
 <!--ACTIVITY:END-->
 
 <sub>A GitHub Action refreshes this list every morning from my public activity.</sub>
