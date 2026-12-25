@@ -211,11 +211,11 @@ Short write-ups on decisions in these projects, each backed by a run in its repo
 ## Latest work
 
 <!--STATS:START-->
-In the last 30 days I merged **84** pull requests across **9** repositories and published **9** releases. <sub>Counted from the GitHub API on Dec 24, 2026.</sub>
+In the last 30 days I merged **85** pull requests across **9** repositories and published **9** releases. <sub>Counted from the GitHub API on Dec 25, 2026.</sub>
 <!--STATS:END-->
 
 <!--ACTIVITY:START-->
-- `Dec 21` opened [Blog: lint_text.py in 30 mins (final sections and checklist)](https://github.com/gpsaggese/gpsaggese.github.io/pull/1201) in **gpsaggese/gpsaggese.github.io**
+- `Dec 25` merged [Blog: lint_text.py in 30 mins (final sections and checklist)](https://github.com/gpsaggese/gpsaggese.github.io/pull/1201) in **gpsaggese/gpsaggese.github.io**
 - `Dec 18` merged [Blog: lint_text.py in 30 mins (Setup and scenarios)](https://github.com/gpsaggese/gpsaggese.github.io/pull/1157) in **gpsaggese/gpsaggese.github.io**
 - `Dec 17` merged [Blog: lint_text.py in 30 mins (WIP, do not merge)](https://github.com/gpsaggese/gpsaggese.github.io/pull/1132) in **gpsaggese/gpsaggese.github.io**
 - `Dec 15` merged [Blog: lint_text.py in 30 mins](https://github.com/gpsaggese/gpsaggese.github.io/pull/1125) in **gpsaggese/gpsaggese.github.io**
