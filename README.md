@@ -211,7 +211,7 @@ Short write-ups on decisions in these projects, each backed by a run in its repo
 ## Latest work
 
 <!--STATS:START-->
-In the last 30 days I merged **84** pull requests across **9** repositories and published **9** releases. <sub>Counted from the GitHub API on Dec 26, 2026.</sub>
+In the last 30 days I merged **84** pull requests across **9** repositories. <sub>Counted from the GitHub API on Dec 27, 2026.</sub>
 <!--STATS:END-->
 
 <!--ACTIVITY:START-->
@@ -242,15 +242,15 @@ Evaluations first, then the newest CI run of each project. A GitHub Action rebui
 | Project | Run | Result | When |
 |---|---|---|---|
 | **agentic-rag-service** | BEIR SciFact retrieval eval | nDCG@10 **0.713**, p95 27.9 ms over 300 queries | [`Sep 28, 2026`](https://github.com/HarshitGadge/agentic-rag-service/blob/d9ce04a2c843cb3648f6f19f6e84bc800de06d28/eval/results/scifact.json) |
+| **capability-runtime** | CI: tests on `main` | passed | [`Dec 27, 2026`](https://github.com/HarshitGadge/capability-runtime/actions/runs/36347628246) |
+| **kafka-databricks-nasa** | CI: tests on `main` | passed | [`Dec 27, 2026`](https://github.com/HarshitGadge/kafka-databricks-nasa/actions/runs/36347502693) |
+| **payments-data-platform** | CI: tests on `main` | passed | [`Dec 26, 2026`](https://github.com/HarshitGadge/payments-data-platform/actions/runs/36347526215) |
 | **fraud-screening** | CI: CI on `main` | passed | [`Dec 01, 2026`](https://github.com/HarshitGadge/fraud-screening/actions/runs/46738332213) |
 | **HarshitGadge.github.io** | CI: pages build and deployment on `main` | passed | [`Dec 01, 2026`](https://github.com/HarshitGadge/HarshitGadge.github.io/actions/runs/46588705739) |
 | **grounded-policy-assistant** | CI: CI on `main` | passed | [`Nov 28, 2026`](https://github.com/HarshitGadge/grounded-policy-assistant/actions/runs/46098858617) |
 | **ragbench** | CI: CI on `main` | passed | [`Nov 28, 2026`](https://github.com/HarshitGadge/ragbench/actions/runs/46093743996) |
 | **agentic-rag-service** | CI: tests on `main` | passed | [`Nov 27, 2026`](https://github.com/HarshitGadge/agentic-rag-service/actions/runs/45939961246) |
 | **medicare-claims-analytics** | CI: ci on `main` | passed | [`Nov 27, 2026`](https://github.com/HarshitGadge/medicare-claims-analytics/actions/runs/45925887322) |
-| **capability-runtime** | CI: tests on `main` | passed | [`Sep 27, 2026`](https://github.com/HarshitGadge/capability-runtime/actions/runs/36347628246) |
-| **payments-data-platform** | CI: tests on `main` | passed | [`Sep 27, 2026`](https://github.com/HarshitGadge/payments-data-platform/actions/runs/36347526215) |
-| **kafka-databricks-nasa** | CI: tests on `main` | passed | [`Sep 27, 2026`](https://github.com/HarshitGadge/kafka-databricks-nasa/actions/runs/36347502693) |
 <!--LEDGER:END-->
 
 ## For AI agents
