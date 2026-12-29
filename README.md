@@ -211,7 +211,7 @@ Short write-ups on decisions in these projects, each backed by a run in its repo
 ## Latest work
 
 <!--STATS:START-->
-In the last 30 days I merged **20** pull requests across **6** repositories. <sub>Counted from the GitHub API on Dec 28, 2026.</sub>
+In the last 30 days I merged **16** pull requests across **4** repositories. <sub>Counted from the GitHub API on Dec 29, 2026.</sub>
 <!--STATS:END-->
 
 <!--ACTIVITY:START-->
