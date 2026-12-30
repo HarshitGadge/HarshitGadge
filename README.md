@@ -211,16 +211,16 @@ Short write-ups on decisions in these projects, each backed by a run in its repo
 ## Latest work
 
 <!--STATS:START-->
-In the last 30 days I merged **16** pull requests across **4** repositories. <sub>Counted from the GitHub API on Dec 29, 2026.</sub>
+In the last 30 days I merged **14** pull requests across **6** repositories. <sub>Counted from the GitHub API on Dec 30, 2026.</sub>
 <!--STATS:END-->
 
 <!--ACTIVITY:START-->
+- `Dec 30` opened [Add a configurable pipeline to maintain markdown files](https://github.com/gpsaggese/helpers/pull/1563) in **gpsaggese/helpers**
+- `Dec 30` merged [Serve the assistant as an authenticated MCP tool](https://github.com/HarshitGadge/grounded-policy-assistant/pull/10) in **grounded-policy-assistant**
+- `Dec 30` merged [Add ragbench regress: list questions that used to pass](https://github.com/HarshitGadge/ragbench/pull/21) in **ragbench**
+- `Dec 29` opened [Fix the lint_text.py problems found while writing its blog](https://github.com/gpsaggese/helpers/pull/1559) in **gpsaggese/helpers**
 - `Dec 25` merged [Blog: lint_text.py in 30 mins (final sections and checklist)](https://github.com/gpsaggese/gpsaggese.github.io/pull/1201) in **gpsaggese/gpsaggese.github.io**
 - `Dec 18` merged [Blog: lint_text.py in 30 mins (Setup and scenarios)](https://github.com/gpsaggese/gpsaggese.github.io/pull/1157) in **gpsaggese/gpsaggese.github.io**
-- `Dec 17` merged [Blog: lint_text.py in 30 mins (WIP, do not merge)](https://github.com/gpsaggese/gpsaggese.github.io/pull/1132) in **gpsaggese/gpsaggese.github.io**
-- `Dec 15` merged [Blog: lint_text.py in 30 mins](https://github.com/gpsaggese/gpsaggese.github.io/pull/1125) in **gpsaggese/gpsaggese.github.io**
-- `Dec 08` merged [Prevent the emdash from being removed in the example about how to not use it](https://github.com/gpsaggese/helpers/pull/1534) in **gpsaggese/helpers**
-- `Dec 08` merged [Blog: Write a blog on cc_lint.py](https://github.com/gpsaggese/gpsaggese.github.io/pull/1066) in **gpsaggese/gpsaggese.github.io**
 <!--ACTIVITY:END-->
 
 <sub>A GitHub Action refreshes this list every morning from my public activity.</sub>
