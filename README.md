@@ -211,16 +211,16 @@ Short write-ups on decisions in these projects, each backed by a run in its repo
 ## Latest work
 
 <!--STATS:START-->
-In the last 30 days I merged **14** pull requests across **6** repositories. <sub>Counted from the GitHub API on Dec 30, 2026.</sub>
+In the last 30 days I merged **15** pull requests across **6** repositories. <sub>Counted from the GitHub API on Dec 31, 2026.</sub>
 <!--STATS:END-->
 
 <!--ACTIVITY:START-->
+- `Dec 31` merged [Bring MiniCheck judge (#20) into main](https://github.com/HarshitGadge/ragbench/pull/22) in **ragbench**
+- `Dec 31` merged [Add MiniCheck as a faithfulness judge](https://github.com/HarshitGadge/ragbench/pull/20) in **ragbench**
+- `Dec 31` merged [Calibrate faithfulness judges against human labels](https://github.com/HarshitGadge/ragbench/pull/19) in **ragbench**
 - `Dec 30` opened [Add a configurable pipeline to maintain markdown files](https://github.com/gpsaggese/helpers/pull/1563) in **gpsaggese/helpers**
 - `Dec 30` merged [Serve the assistant as an authenticated MCP tool](https://github.com/HarshitGadge/grounded-policy-assistant/pull/10) in **grounded-policy-assistant**
 - `Dec 30` merged [Add ragbench regress: list questions that used to pass](https://github.com/HarshitGadge/ragbench/pull/21) in **ragbench**
-- `Dec 29` opened [Fix the lint_text.py problems found while writing its blog](https://github.com/gpsaggese/helpers/pull/1559) in **gpsaggese/helpers**
-- `Dec 25` merged [Blog: lint_text.py in 30 mins (final sections and checklist)](https://github.com/gpsaggese/gpsaggese.github.io/pull/1201) in **gpsaggese/gpsaggese.github.io**
-- `Dec 18` merged [Blog: lint_text.py in 30 mins (Setup and scenarios)](https://github.com/gpsaggese/gpsaggese.github.io/pull/1157) in **gpsaggese/gpsaggese.github.io**
 <!--ACTIVITY:END-->
 
 <sub>A GitHub Action refreshes this list every morning from my public activity.</sub>
@@ -242,13 +242,13 @@ Evaluations first, then the newest CI run of each project. A GitHub Action rebui
 | Project | Run | Result | When |
 |---|---|---|---|
 | **agentic-rag-service** | BEIR SciFact retrieval eval | nDCG@10 **0.713**, p95 27.9 ms over 300 queries | [`Sep 28, 2026`](https://github.com/HarshitGadge/agentic-rag-service/blob/d9ce04a2c843cb3648f6f19f6e84bc800de06d28/eval/results/scifact.json) |
+| **ragbench** | CI: CI on `main` | passed | [`Dec 31, 2026`](https://github.com/HarshitGadge/ragbench/actions/runs/52869832939) |
+| **grounded-policy-assistant** | CI: CI on `main` | **failure** | [`Dec 30, 2026`](https://github.com/HarshitGadge/grounded-policy-assistant/actions/runs/52842359825) |
 | **capability-runtime** | CI: tests on `main` | passed | [`Dec 27, 2026`](https://github.com/HarshitGadge/capability-runtime/actions/runs/36347628246) |
 | **kafka-databricks-nasa** | CI: tests on `main` | passed | [`Dec 27, 2026`](https://github.com/HarshitGadge/kafka-databricks-nasa/actions/runs/36347502693) |
 | **payments-data-platform** | CI: tests on `main` | passed | [`Dec 26, 2026`](https://github.com/HarshitGadge/payments-data-platform/actions/runs/36347526215) |
 | **fraud-screening** | CI: CI on `main` | passed | [`Dec 01, 2026`](https://github.com/HarshitGadge/fraud-screening/actions/runs/46738332213) |
 | **HarshitGadge.github.io** | CI: pages build and deployment on `main` | passed | [`Dec 01, 2026`](https://github.com/HarshitGadge/HarshitGadge.github.io/actions/runs/46588705739) |
-| **grounded-policy-assistant** | CI: CI on `main` | passed | [`Nov 28, 2026`](https://github.com/HarshitGadge/grounded-policy-assistant/actions/runs/46098858617) |
-| **ragbench** | CI: CI on `main` | passed | [`Nov 28, 2026`](https://github.com/HarshitGadge/ragbench/actions/runs/46093743996) |
 | **agentic-rag-service** | CI: tests on `main` | passed | [`Nov 27, 2026`](https://github.com/HarshitGadge/agentic-rag-service/actions/runs/45939961246) |
 | **medicare-claims-analytics** | CI: ci on `main` | passed | [`Nov 27, 2026`](https://github.com/HarshitGadge/medicare-claims-analytics/actions/runs/45925887322) |
 <!--LEDGER:END-->
