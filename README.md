@@ -211,16 +211,16 @@ Short write-ups on decisions in these projects, each backed by a run in its repo
 ## Latest work
 
 <!--STATS:START-->
-In the last 30 days I merged **15** pull requests across **6** repositories. <sub>Counted from the GitHub API on Dec 31, 2026.</sub>
+In the last 30 days I merged **12** pull requests across **4** repositories. <sub>Counted from the GitHub API on Jan 01, 2027.</sub>
 <!--STATS:END-->
 
 <!--ACTIVITY:START-->
+- `Dec 31` opened [AISE: Plan the chapter on maintaining markdown and documentation](https://github.com/gpsaggese/gpsaggese.github.io/pull/1298) in **gpsaggese/gpsaggese.github.io**
 - `Dec 31` merged [Bring MiniCheck judge (#20) into main](https://github.com/HarshitGadge/ragbench/pull/22) in **ragbench**
 - `Dec 31` merged [Add MiniCheck as a faithfulness judge](https://github.com/HarshitGadge/ragbench/pull/20) in **ragbench**
 - `Dec 31` merged [Calibrate faithfulness judges against human labels](https://github.com/HarshitGadge/ragbench/pull/19) in **ragbench**
 - `Dec 30` opened [Add a configurable pipeline to maintain markdown files](https://github.com/gpsaggese/helpers/pull/1563) in **gpsaggese/helpers**
 - `Dec 30` merged [Serve the assistant as an authenticated MCP tool](https://github.com/HarshitGadge/grounded-policy-assistant/pull/10) in **grounded-policy-assistant**
-- `Dec 30` merged [Add ragbench regress: list questions that used to pass](https://github.com/HarshitGadge/ragbench/pull/21) in **ragbench**
 <!--ACTIVITY:END-->
 
 <sub>A GitHub Action refreshes this list every morning from my public activity.</sub>
